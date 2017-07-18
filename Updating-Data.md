@@ -20,7 +20,7 @@ After updating parsedData.tsv:
 2. Copy the contents of the output file, epAuthorsNumSubset.csv.
 
 
-3. Paste into a [I'm an inline-style link](https://www.google.com) link:http://www.csvjson.com/csv2json/[JSON converter], and convert.
+3. Paste into a [JSON converter](http://www.csvjson.com/csv2json), and convert.
 4. Copy the output of that conversion *without* the top bracket.
 5. Paste into a file called subData.json.
 6. At the top of that file, paste:
