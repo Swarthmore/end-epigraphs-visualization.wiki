@@ -9,4 +9,11 @@ index.html has several design variables that are easily changed. Search the prog
 * highlightColorRightClick determines the highlight color for clicks on the right side. HighlightColorLeftClick and highlightColorRightClick are currently set to the same color.
 * highlightColorLeftHover determines the highlight color for hovering on the left side. HighlightColorLeftHover and highlightColorRightHover are currently set to the same color.
 * highlightColorRightHover determines the highlight color for hovering on the right side. HighlightColorLeftHover and highlightColorRightHover are currently set to the same color.
-* h
+* regColor determines the non-highlighted color for text and the outline of the nodes.
+* regLineColor determines the non-highlighted color for lines.
+* regNodeColor determines the non-highlighted color for nodes.
+* regLineWidth determines the non-highlighted width of the lines.
+* regNodeWidth determines the non-highlighted width of the nodes.
+* thickLineWidth determines the highlighted width of the lines.
+* thickNodeWidth determines the highlighted width of the nodes.
+* font is set to the name of the Google Font. To change font, also change the line in the HTML at the beginning: `<link href="https://fonts.googleapis.com/css?family=`[font variable name]. link:https://fonts.google.com/[Google Fonts] will help you there.
