@@ -1,4 +1,4 @@
-connectingLines
+*connectingLines*
 
 ***
 
@@ -51,7 +51,7 @@ index.html has several design variables that are easily changed. Search the prog
 *sortRight* sets the default sorting on the right side (either alphabetize or date)
 
 
-bubbleChart
+*bubbleChart*
 
 ***
 
