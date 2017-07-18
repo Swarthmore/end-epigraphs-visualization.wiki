@@ -16,12 +16,12 @@ bubbleChart
 bubbleChart reads its data from the output of dataCleanup.py, parsedData.tsv. So run dataCleanup.py as per the instructions above first.
 
 After updating parsedData.tsv:
-1. Run referencedEpAuthors.py by typing `python referencedEpAuthors.py`.
-2. Copy the contents of the output file, epAuthorsNumSubset.csv.
-3. Paste into a link:http://www.csvjson.com/csv2json/[JSON converter], and convert.
-4. Copy the output of that conversion *without* the top bracket.
-5. Paste into a file called subData.json.
-6. At the top of that file, paste:
+. Run referencedEpAuthors.py by typing `python referencedEpAuthors.py`.
+. Copy the contents of the output file, epAuthorsNumSubset.csv.
+. Paste into a link:http://www.csvjson.com/csv2json/[JSON converter], and convert.
+. Copy the output of that conversion *without* the top bracket.
+. Paste into a file called subData.json.
+. At the top of that file, paste:
 ``{``
   ``"name": "MostReferencedAuthorsIn18thCentury",``
   ``"children":  [``
