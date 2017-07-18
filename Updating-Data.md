@@ -25,11 +25,11 @@ After updating parsedData.tsv:
 5. Paste into a file called subData.json.
 6. At the top of that file, paste:
 
-{
+`{`
   
-  "name": "MostReferencedAuthorsIn18thCentury",
+  `"name": "MostReferencedAuthorsIn18thCentury",`
   
-  "children":  [
+  `"children":  [`
 
 7. At the bottom of that file, on a new line, paste:
 
