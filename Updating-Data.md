@@ -24,6 +24,6 @@ After updating parsedData.tsv:
 4. Copy the output of that conversion *without* the top bracket.
 5. Paste into a file called subData.json.
 6. At the top of that file, paste:
-``{``
-  ``"name": "MostReferencedAuthorsIn18thCentury",``
-  ``"children":  [``
+{
+  "name": "MostReferencedAuthorsIn18thCentury",
+  "children":  [
