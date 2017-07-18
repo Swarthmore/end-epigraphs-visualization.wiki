@@ -1,4 +1,4 @@
-index.html has several design variables that are easily changed. Search the program for the line `// set design variables`; it should be around line 80.
+*index.html has several design variables that are easily changed. Search the program for the line `// set design variables`; it should be around line 80.
 
 leftAlign determines where the X position of the left nodes, and subsequently the left position of everything. Its minimum value is 450. If you change leftAlign, you may also want to change the css for p's left position. Search for `p {`. Currently left is hand set to leftAlign-250, but you can make it whatever you like. This section determines where the descriptive text at the bottom of the screen appears.
 
