@@ -1,4 +1,4 @@
-connectingLines
+**connectingLines**
 
 ***
 
@@ -10,7 +10,7 @@ The visualization highlights connections in light blue upon hovering over the co
 
 By default, you will see all connections stemming from works published between 1700-1790. The span of publishing dates can be changed. At the bottom of the visualization, there is a timeline. Drag the sliders to your preferred date range. 
 
-bubbleChart
+**bubbleChart**
 
 ***
 Hover over any bubble to see the number of times that author appears in the dataset.
