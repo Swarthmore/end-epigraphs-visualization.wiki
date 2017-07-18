@@ -33,4 +33,4 @@ After updating parsedData.tsv:
 
 7. At the bottom of that file, on a new line, paste:
 
-  }
+  `}`
