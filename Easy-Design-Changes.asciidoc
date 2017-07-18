@@ -17,3 +17,14 @@ index.html has several design variables that are easily changed. Search the prog
 * thickLineWidth determines the highlighted width of the lines.
 * thickNodeWidth determines the highlighted width of the nodes.
 * font is set to the name of the Google Font. To change font, also change the line in the HTML at the beginning: `<link href="https://fonts.googleapis.com/css?family=`[font variable name]. link:https://fonts.google.com/[Google Fonts] will help you there.
+* fontSize determines the size of everything except the heading at the top.
+* fontSizeTitle determines the size of the heading at the top.
+* minDate determines the earliest publication date to include in the dataset and in the timeline at the bottom.
+* maxDate determines the latest publication date to include in the dataset and in the timeline at the bottom.
+
+
+  var typeLeft = "author";
+  // default 'alphabetize' sorting on left (as opposed to 'date')
+  var sortLeft = "alphabetize";
+  // default 'date' sorting on right (as opposed to 'alphabetize')
+  var sortRight = "date";
