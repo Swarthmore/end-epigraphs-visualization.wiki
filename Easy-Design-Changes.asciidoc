@@ -21,10 +21,5 @@ index.html has several design variables that are easily changed. Search the prog
 * fontSizeTitle determines the size of the heading at the top.
 * minDate determines the earliest publication date to include in the dataset and in the timeline at the bottom.
 * maxDate determines the latest publication date to include in the dataset and in the timeline at the bottom.
-
-
-  var typeLeft = "author";
-  // default 'alphabetize' sorting on left (as opposed to 'date')
-  var sortLeft = "alphabetize";
-  // default 'date' sorting on right (as opposed to 'alphabetize')
-  var sortRight = "date";
+* sortLeft sets the default sorting on the left side (either alphabetize or date)
+* sortRight sets the default sorting on the right side (either alphabetize or date)
