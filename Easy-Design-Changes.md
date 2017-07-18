@@ -52,6 +52,7 @@ index.html has several design variables that are easily changed. Search the prog
 
 
 bubbleChart
+
 ***
 
 *scheme* determines what color scheme to use. See the link:https://github.com/d3/d3-scale/blob/master/README.md#schemeCategory10/[documentation] to choose a color scheme.
