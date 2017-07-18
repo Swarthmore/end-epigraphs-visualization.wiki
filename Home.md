@@ -1,0 +1,1 @@
+Welcome to the END-Visualization wiki! This repository currently holds all the files relevant to the epigraph visualization. On this Wiki, you can find information about the project and dataset, learn how to use the pre-made epigraph visualization, and discover how to update the data.
