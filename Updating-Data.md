@@ -30,3 +30,6 @@ After updating parsedData.tsv:
   "name": "MostReferencedAuthorsIn18thCentury",
   
   "children":  [
+7. At the bottom of that file, on a new line, paste:
+
+  }
