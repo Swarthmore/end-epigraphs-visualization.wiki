@@ -5,8 +5,8 @@ index.html has several design variables that are easily changed. Search the prog
 * betweenSpaceX determines how much space there is between the left nodes and the right nodes. Set this to a minimum of 300.
 * betweenSpaceY determines how much space there is between text elements on the left and right.
 * nodeSize determines the radius of each node.
-* highlightColorLeftClick determines the highlight color for clicks on the left side. (highlightColorLeftClick and highlightColorRightClick are currently set to the same colors.)
-* highlightColorRightClick determines the highlight color for clicks on the right side. (highlightColorLeftClick and highlightColorRightClick are currently set to the same colors.)
-* highlightColorLeftHover determines the highlight color for hovering on the left side. (highlightColorLeftHover and highlightColorRightHover are currently set to the same colors.)
-* highlightColorRightHover determines the highlight color for hovering on the right side. (highlightColorLeftHover and highlightColorRightHover are currently set to the same colors.)
+* highlightColorLeftClick determines the highlight color for clicks on the left side. HighlightColorLeftClick and highlightColorRightClick are currently set to the same color.
+* highlightColorRightClick determines the highlight color for clicks on the right side. HighlightColorLeftClick and highlightColorRightClick are currently set to the same color.
+* highlightColorLeftHover determines the highlight color for hovering on the left side. HighlightColorLeftHover and highlightColorRightHover are currently set to the same color.
+* highlightColorRightHover determines the highlight color for hovering on the right side. HighlightColorLeftHover and highlightColorRightHover are currently set to the same color.
 * h
