@@ -55,4 +55,8 @@ bubbleChart
 
 ***
 
-*scheme* determines what color scheme to use. See the link:https://github.com/d3/d3-scale/blob/master/README.md#schemeCategory10/[documentation] to choose a color scheme.
+index.html has a few design variables that are easily changed. Search the program for the line `// set design variables`; it should be around line 13.
+
+*scheme* determines what color scheme to use. See the link:https://github.com/d3/d3-scale/blob/master/README.md#schemeCategory10/[documentation] to choose.
+
+*file* determines which file to use. Set this equal to allData.json to see epigraph authors with less than three mentions, as well. Just be sure to change the next line, fontSize, to "10px", as well.
