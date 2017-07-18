@@ -1,6 +1,7 @@
-*connectingLines*
 
 ***
+
+*connectingLines*
 
 index.html has several design variables that are easily changed. Search the program for the line `// set design variables`; it should be around line 80.
 
@@ -51,9 +52,10 @@ index.html has several design variables that are easily changed. Search the prog
 *sortRight* sets the default sorting on the right side (either alphabetize or date)
 
 
-*bubbleChart*
 
 ***
+
+*bubbleChart*
 
 index.html has a few design variables that are easily changed. Search the program for the line `// set design variables`; it should be around line 13.
 
