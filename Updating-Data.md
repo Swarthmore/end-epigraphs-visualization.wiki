@@ -28,4 +28,5 @@ After updating parsedData.tsv:
 {
   
   "name": "MostReferencedAuthorsIn18thCentury",
+  
   "children":  [
