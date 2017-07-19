@@ -1,3 +1,5 @@
+UPDATE
+
 Rules for title parser:
 
 If “by” (case insensitive) found, truncate title
