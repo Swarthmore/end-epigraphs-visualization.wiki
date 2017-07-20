@@ -4,7 +4,7 @@
 
 index.html has several design variables that are easily changed. Search the program for the line `// set design variables`; it should be around line 80.
 
-*leftAlign* determines where the X position of the left nodes, and subsequently the left position of everything. Its minimum value is 450. If you change leftAlign, you may also want to change the css for p's left position. Search for `p {`. Currently left is hand set to leftAlign-250, but you can make it whatever you like. This section determines where the descriptive text at the bottom of the screen appears.
+*leftAlign* determines where the X position of the left nodes, and subsequently the left position of everything. Its minimum value is 450. If you change leftAlign, you may also want to change the css for p's left position. Search for `p {`. Currently left is hand set to leftAlign-225, but you can make it whatever you like. This section determines where the descriptive text at the bottom of the screen appears.
 
 *topAlign* determines the position of the first text element on the left and right.
 
@@ -39,6 +39,8 @@ index.html has several design variables that are easily changed. Search the prog
 *font* is set to the name of the Google Font. To change font, also change the line in the HTML at the beginning: `<link href="https://fonts.googleapis.com/css?family=`[font variable name]. link:https://fonts.google.com/[Google Fonts] will help you there.
 
 *fontSize* determines the size of everything except the heading at the top.
+
+*fontSizeSorters* determines the size of the sorting buttons on the top left and top right. You will have to hand-change the x position of the arrows (search arrow) if you modify this.
 
 *fontSizeTitle* determines the size of the heading at the top.
 
